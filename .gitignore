@@ -1,0 +1,17 @@
+# Build artifacts
+_beamradio_build/
+Releases/
+Radio stations/
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+._*
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
